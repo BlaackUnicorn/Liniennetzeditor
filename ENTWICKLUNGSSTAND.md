@@ -16,3 +16,6 @@ NSIS erstellt Desktopverknüpfung immer, auch bei Updates, und Startmenüverknü
 
 ## 0.2.5
 Nutzerprotokoll bestätigt erfolgreiche Erkennung von 0.2.3, aber HTTP 404 für Bindestrich-Dateinamen. GitHub-API bestätigt tatsächlich veröffentlichte Punkt-Dateinamen bei 0.2.3 und 0.2.4. Expliziter artifactName mit Bindestrichen; Workflow prüft EXE, Blockmap und Metadaten vor Veröffentlichung. Bestehende Releases unverändert. Automatisches Update von 0.2.2 auf 0.2.5 noch zu testen.
+
+## 0.2.6
+Offene Zwischenhaltestellen wieder weiß mit schwarzem Rand ohne Farbring. Endstellen- und Teilendstellen-Liniennummern im Auswahlmodus frei per Maus verschiebbar, unabhängig vom Raster und je Linie separat gespeichert; numerische Versätze und Rücksetzen in Eigenschaften. Alte gemeinsame Versätze bleiben als Standard erhalten. Undo/Redo und JSON nutzen die gespeicherten Versätze. Praktischer UI-Test offen.
