@@ -1,0 +1,30 @@
+{
+  "name": "liniennetzeditor",
+  "version": "0.1.0",
+  "description": "Schematischer Liniennetzeditor",
+  "author": "BlaackUnicorn",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win"
+  },
+  "dependencies": {
+    "electron-updater": "^6.3.9"
+  },
+  "devDependencies": {
+    "electron": "^39.0.0",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "de.blaackunicorn.liniennetzeditor",
+    "productName": "Liniennetzeditor",
+    "win": {
+      "target": "nsis"
+    },
+    "publish": {
+      "provider": "github",
+      "owner": "BlaackUnicorn",
+      "repo": "Liniennetzeditor"
+    }
+  }
+}
