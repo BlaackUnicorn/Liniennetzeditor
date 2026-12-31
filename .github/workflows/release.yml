@@ -1,6 +1,9 @@
 name: Windows Release
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [package.json]
 permissions:
   contents: write
 concurrency:
@@ -14,11 +17,27 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: npm install
+      - name: Check release version
+        id: version
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          $version = node -p "require('./package.json').version"
+          gh release view "v$version" --json isDraft
+          if ($LASTEXITCODE -eq 0) { "needed=false" >> $env:GITHUB_OUTPUT } else { "needed=true" >> $env:GITHUB_OUTPUT }
+          exit 0
+      - if: steps.version.outputs.needed == 'true'
+        run: npm install
       - name: Syntax check
+        if: steps.version.outputs.needed == 'true'
         run: node -e "const fs=require('fs'); new Function(fs.readFileSync('index.html','utf8').split('<script>')[1].split('</script>')[0])"
-      - run: npm run dist -- --publish never
+      - if: steps.version.outputs.needed == 'true'
+        run: node --check main.js
+      - if: steps.version.outputs.needed == 'true'
+        run: npm run dist -- --publish never
       - name: Publish single release
+        if: steps.version.outputs.needed == 'true'
         shell: pwsh
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
