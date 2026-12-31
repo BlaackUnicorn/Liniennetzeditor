@@ -1,6 +1,6 @@
 {
   "name": "liniennetzeditor",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Schematischer Liniennetzeditor",
   "author": "BlaackUnicorn",
   "main": "main.js",
