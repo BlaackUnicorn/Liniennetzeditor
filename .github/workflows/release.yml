@@ -3,6 +3,9 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: windows-release
+  cancel-in-progress: false
 jobs:
   build:
     runs-on: windows-latest
@@ -12,6 +15,18 @@ jobs:
         with:
           node-version: 22
       - run: npm install
-      - run: npm run dist -- --publish always
+      - name: Syntax check
+        run: node -e "const fs=require('fs'); new Function(fs.readFileSync('index.html','utf8').split('<script>')[1].split('</script>')[0])"
+      - run: npm run dist -- --publish never
+      - name: Publish single release
+        shell: pwsh
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          $version = node -p "require('./package.json').version"
+          $tag = "v$version"
+          $exe = @(Get-ChildItem dist -Filter *.exe)
+          $block = @(Get-ChildItem dist -Filter *.blockmap)
+          if ($exe.Count -ne 1 -or $block.Count -ne 1 -or !(Test-Path dist/latest.yml)) { throw "Missing or ambiguous release assets" }
+          gh release create $tag $exe[0].FullName $block[0].FullName dist/latest.yml --title $version --notes "Liniennetzeditor $version" --target "${{ github.sha }}"
+          if ($LASTEXITCODE -ne 0) { throw "Release publication failed" }
