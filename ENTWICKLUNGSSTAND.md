@@ -19,3 +19,6 @@ Nutzerprotokoll bestätigt erfolgreiche Erkennung von 0.2.3, aber HTTP 404 für 
 
 ## 0.2.6
 Offene Zwischenhaltestellen wieder weiß mit schwarzem Rand ohne Farbring. Endstellen- und Teilendstellen-Liniennummern im Auswahlmodus frei per Maus verschiebbar, unabhängig vom Raster und je Linie separat gespeichert; numerische Versätze und Rücksetzen in Eigenschaften. Alte gemeinsame Versätze bleiben als Standard erhalten. Undo/Redo und JSON nutzen die gespeicherten Versätze. Praktischer UI-Test offen.
+
+## 0.2.7
+Automatische Parallelführung auf geometrisch deckungsgleichen geraden Teilabschnitten (auch teilweise überlappend und entgegengesetzte Richtung). Stabile Reihenfolge nach Linienliste, Breiten und 2 Einheiten Abstand zwischen Außenrändern. Versetzte Pfade mit Eckverbindungen und vorhandener Rundung. Stationssymbole bleiben zunächst unverändert; gemeinsame Stationsbalken, optimierte Verzweigungen und praktische Tests offen. Berechnung nur Darstellung, gespeicherte Knoten unverändert.
