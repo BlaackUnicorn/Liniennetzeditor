@@ -1,6 +1,6 @@
 {
   "name": "liniennetzeditor",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "Schematischer Liniennetzeditor",
   "author": "BlaackUnicorn",
   "main": "main.js",
@@ -19,12 +19,18 @@
     "appId": "de.blaackunicorn.liniennetzeditor",
     "productName": "Liniennetzeditor",
     "win": {
-      "target": "nsis"
+      "target": "nsis",
+      "icon": "build/icon.ico"
     },
     "publish": {
       "provider": "github",
       "owner": "BlaackUnicorn",
       "repo": "Liniennetzeditor"
+    },
+    "nsis": {
+      "createDesktopShortcut": "always",
+      "createStartMenuShortcut": true,
+      "shortcutName": "Liniennetzeditor"
     }
   }
 }
