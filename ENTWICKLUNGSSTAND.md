@@ -10,3 +10,6 @@ Automatische Release-Erstellung bei Änderungen an package.json auf main. Bereit
 
 ## 0.2.3
 Zwischenhaltestellen einzelner Linien: schwarzer Außenrand, direkt angrenzende Linienfarbe, weißer Kern. Teilendstellen-Nummernschild ohne weißen Zwischenrand; reguläre Endstellen vorläufig mit vollfarbigem Nummernschild und Kontrastschrift. Durchfahrt unterdrückt Endstellenschild. Gemeinsame Haltestellen behalten bisheriges Symbol. Original-DVB-PDF nicht abgeglichen; genaue Endstellengestaltung und praktische Tests offen. Automatischer Release über Versionsanhebung.
+
+## 0.2.4
+NSIS erstellt Desktopverknüpfung immer, auch bei Updates, und Startmenüverknüpfung. Eigenes blau-grün-weißes Liniennetzsymbol wird im Windows-Build als ICO generiert und in die EXE eingebettet. Explizite Windows AppUserModelId. Ursache des bisherigen fehlenden Symbols nicht bestätigt. Build, Symbol und Verknüpfung noch nicht praktisch getestet.
