@@ -7,3 +7,6 @@ Update-Menü mit Status, Version, Fortschritt im Fenstertitel, manueller Prüfun
 
 ## 0.2.2
 Automatische Release-Erstellung bei Änderungen an package.json auf main. Bereits vorhandene Versions-Releases werden übersprungen; manueller Start bleibt als Notfalloption. Versionsnummer zuletzt erhöhen, nachdem alle Änderungen hochgeladen sind. Zusätzliche Syntaxprüfung main.js. 0.2.2 dient als Update-Test; automatischer Build und Installation noch nicht bestätigt.
+
+## 0.2.3
+Zwischenhaltestellen einzelner Linien: schwarzer Außenrand, direkt angrenzende Linienfarbe, weißer Kern. Teilendstellen-Nummernschild ohne weißen Zwischenrand; reguläre Endstellen vorläufig mit vollfarbigem Nummernschild und Kontrastschrift. Durchfahrt unterdrückt Endstellenschild. Gemeinsame Haltestellen behalten bisheriges Symbol. Original-DVB-PDF nicht abgeglichen; genaue Endstellengestaltung und praktische Tests offen. Automatischer Release über Versionsanhebung.
