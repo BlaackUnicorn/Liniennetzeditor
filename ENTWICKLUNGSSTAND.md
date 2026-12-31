@@ -13,3 +13,6 @@ Zwischenhaltestellen einzelner Linien: schwarzer Außenrand, direkt angrenzende 
 
 ## 0.2.4
 NSIS erstellt Desktopverknüpfung immer, auch bei Updates, und Startmenüverknüpfung. Eigenes blau-grün-weißes Liniennetzsymbol wird im Windows-Build als ICO generiert und in die EXE eingebettet. Explizite Windows AppUserModelId. Ursache des bisherigen fehlenden Symbols nicht bestätigt. Build, Symbol und Verknüpfung noch nicht praktisch getestet.
+
+## 0.2.5
+Nutzerprotokoll bestätigt erfolgreiche Erkennung von 0.2.3, aber HTTP 404 für Bindestrich-Dateinamen. GitHub-API bestätigt tatsächlich veröffentlichte Punkt-Dateinamen bei 0.2.3 und 0.2.4. Expliziter artifactName mit Bindestrichen; Workflow prüft EXE, Blockmap und Metadaten vor Veröffentlichung. Bestehende Releases unverändert. Automatisches Update von 0.2.2 auf 0.2.5 noch zu testen.
