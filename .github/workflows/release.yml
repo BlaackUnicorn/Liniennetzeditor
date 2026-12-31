@@ -29,6 +29,31 @@ jobs:
           exit 0
       - if: steps.version.outputs.needed == 'true'
         run: npm install
+      - name: Generate application icon
+        if: steps.version.outputs.needed == 'true'
+        shell: pwsh
+        run: |
+          Add-Type -AssemblyName System.Drawing
+          New-Item -ItemType Directory -Force build | Out-Null
+          $bmp = [System.Drawing.Bitmap]::new(256,256)
+          $g = [System.Drawing.Graphics]::FromImage($bmp)
+          $g.SmoothingMode = [System.Drawing.Drawing2D.SmoothingMode]::AntiAlias
+          $g.Clear([System.Drawing.Color]::FromArgb(7,84,119))
+          $pen = [System.Drawing.Pen]::new([System.Drawing.Color]::White,18)
+          $g.DrawLines($pen,[System.Drawing.Point[]]@([System.Drawing.Point]::new(48,190),[System.Drawing.Point]::new(112,126),[System.Drawing.Point]::new(208,126)))
+          $pen.Color = [System.Drawing.Color]::FromArgb(151,213,94)
+          $g.DrawLines($pen,[System.Drawing.Point[]]@([System.Drawing.Point]::new(48,62),[System.Drawing.Point]::new(112,126),[System.Drawing.Point]::new(112,208)))
+          foreach ($xy in @(@(48,190),@(112,126),@(208,126),@(48,62),@(112,208))) {
+            $g.FillRectangle([System.Drawing.Brushes]::White,[int]$xy[0]-12,[int]$xy[1]-12,24,24)
+          }
+          $stream = [System.IO.MemoryStream]::new()
+          $bmp.Save($stream,[System.Drawing.Imaging.ImageFormat]::Png)
+          $png = $stream.ToArray()
+          $file = [System.IO.BinaryWriter]::new([System.IO.File]::Create((Join-Path $PWD 'build/icon.ico')))
+          $file.Write([uint16]0); $file.Write([uint16]1); $file.Write([uint16]1)
+          $file.Write([byte[]]@(0,0,0,0)); $file.Write([uint16]1); $file.Write([uint16]32)
+          $file.Write([uint32]$png.Length); $file.Write([uint32]22); $file.Write($png)
+          $file.Dispose(); $stream.Dispose(); $pen.Dispose(); $g.Dispose(); $bmp.Dispose()
       - name: Syntax check
         if: steps.version.outputs.needed == 'true'
         run: node -e "const fs=require('fs'); new Function(fs.readFileSync('index.html','utf8').split('<script>')[1].split('</script>')[0])"
