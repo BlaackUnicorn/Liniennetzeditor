@@ -72,5 +72,8 @@ jobs:
           $exe = @(Get-ChildItem dist -Filter *.exe)
           $block = @(Get-ChildItem dist -Filter *.blockmap)
           if ($exe.Count -ne 1 -or $block.Count -ne 1 -or !(Test-Path dist/latest.yml)) { throw "Missing or ambiguous release assets" }
+          $expected = "Liniennetzeditor-Setup-$version.exe"
+          if ($exe[0].Name -ne $expected -or $block[0].Name -ne "$expected.blockmap") { throw "Unexpected asset names" }
+          if (!(Select-String -Path dist/latest.yml -SimpleMatch $expected -Quiet)) { throw "Update metadata does not reference installer" }
           gh release create $tag $exe[0].FullName $block[0].FullName dist/latest.yml --title $version --notes "Liniennetzeditor $version" --target "${{ github.sha }}"
           if ($LASTEXITCODE -ne 0) { throw "Release publication failed" }
