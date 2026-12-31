@@ -1,6 +1,6 @@
 {
   "name": "liniennetzeditor",
-  "version": "0.2.4",
+  "version": "0.2.5",
   "description": "Schematischer Liniennetzeditor",
   "author": "BlaackUnicorn",
   "main": "main.js",
@@ -31,6 +31,7 @@
       "createDesktopShortcut": "always",
       "createStartMenuShortcut": true,
       "shortcutName": "Liniennetzeditor"
-    }
+    },
+    "artifactName": "Liniennetzeditor-Setup-${version}.${ext}"
   }
 }
