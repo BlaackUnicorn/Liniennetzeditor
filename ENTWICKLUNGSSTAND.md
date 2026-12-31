@@ -4,3 +4,6 @@ Offen: automatische Parallelführung, komfortable gemeinsame Stationszuordnung, 
 
 ## 0.2.1
 Update-Menü mit Status, Version, Fortschritt im Fenstertitel, manueller Prüfung, Installationsdialog und dauerhaftem updater.log im userData/logs. Expliziter öffentlicher GitHub-Feed. Automatischer Download, Installation nach Bestätigung. 0.2.0 Build und gemeinsamer Release laut Nutzer-Screenshots erfolgreich; Update von 0.1.0 nicht erfolgt, Ursache unbekannt. 0.2.1 noch nicht gebaut oder praktisch getestet; 0.2.2 als Update-Test vorgesehen.
+
+## 0.2.2
+Automatische Release-Erstellung bei Änderungen an package.json auf main. Bereits vorhandene Versions-Releases werden übersprungen; manueller Start bleibt als Notfalloption. Versionsnummer zuletzt erhöhen, nachdem alle Änderungen hochgeladen sind. Zusätzliche Syntaxprüfung main.js. 0.2.2 dient als Update-Test; automatischer Build und Installation noch nicht bestätigt.
