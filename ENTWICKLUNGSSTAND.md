@@ -22,3 +22,6 @@ Offene Zwischenhaltestellen wieder weiß mit schwarzem Rand ohne Farbring. Endst
 
 ## 0.2.7
 Automatische Parallelführung auf geometrisch deckungsgleichen geraden Teilabschnitten (auch teilweise überlappend und entgegengesetzte Richtung). Stabile Reihenfolge nach Linienliste, Breiten und 2 Einheiten Abstand zwischen Außenrändern. Versetzte Pfade mit Eckverbindungen und vorhandener Rundung. Stationssymbole bleiben zunächst unverändert; gemeinsame Stationsbalken, optimierte Verzweigungen und praktische Tests offen. Berechnung nur Darstellung, gespeicherte Knoten unverändert.
+
+## Verbindliche grafische Referenz
+Vor jeder grafischen Änderung den originalen DVB-Liniennetzplan direkt visuell prüfen: https://www.dvb.de/-/media/files/liniennetz/dvb_lnp_0501_st_2026_pdf.pdf . Linienabstände (sichtbare weiße Lücken zwischen schwarzen Außenrändern), Stationssymbole, Liniennummern, Endstellen, Kurven und Verzweigungen am Original orientieren. Bei fehlendem Zugriff ausdrücklich darauf hinweisen und keine vermeintlich originalgetreue Darstellung erfinden. Nutzerwünsche haben Vorrang. Offene Aufgabe: Parallelabstand anhand Original prüfen und anpassen.
