@@ -67,3 +67,6 @@ Stations-Linienzuordnung als vier Spalten eckiger farbiger Nummernfelder statt C
 
 ## 0.2.21
 Ursache der waagerechten Überlagerung reproduziert: Kollinearitätstest hatte nx und ny vertauscht. Korrigiert. JavaScript-Geometrietest mit zwei Linien waagerecht-diagonal-waagerecht: vorher beide horizontal y=0/80, nachher 14 Einheiten Mittellinienabstand (4 freie Lücke bei Breite 8 plus Rand); umgekehrte Zeichenrichtung ebenfalls bestanden. Windows-UI-Test offen.
+
+## 0.2.22
+Liniennummernfelder in Stationseigenschaften zeigen immer die volle individuell eingestellte Linienfarbe, auch ohne Zuordnung. Schwarzer Rahmen kennzeichnet Halt, gestrichelter Rahmen Durchfahrt. Kontrasttext unabhängig vom Auswahlstatus. UI-Test offen.
