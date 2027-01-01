@@ -130,3 +130,6 @@ Manuelle Option großer Umsteigepunkt: weißes rechteckiges Symbol mit schwarzer
 
 ## 0.2.42
 Große Umsteigepunkte erhalten keinen grauen Namenshintergrund allein aufgrund ihrer Knotenfunktion. Hintergrund nur nach bisheriger End-/Teilendstellenlogik. Symbol unverändert. Syntaxprüfung bestanden, visueller Test offen.
+
+## 0.2.43
+Liniennummer-Schriftfarbe Auto/Weiß/Schwarz je Linie, Teilendstellen weiterhin Linienfarbe. Zwei benannte Weiterzeichnen-Schaltflächen für Anfang und Ende; Einfügen per unshift bzw. push ohne Umkehr bestehender Reihenfolge, Vorschau am gewählten Ende. Syntaxprüfung bestanden, interaktiver Windows-Test offen.
