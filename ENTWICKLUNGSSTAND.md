@@ -70,3 +70,6 @@ Ursache der waagerechten Überlagerung reproduziert: Kollinearitätstest hatte n
 
 ## 0.2.22
 Liniennummernfelder in Stationseigenschaften zeigen immer die volle individuell eingestellte Linienfarbe, auch ohne Zuordnung. Schwarzer Rahmen kennzeichnet Halt, gestrichelter Rahmen Durchfahrt. Kontrasttext unabhängig vom Auswahlstatus. UI-Test offen.
+
+## 0.2.23
+Neue Linie im Seitenfenster legt sofort leere Linie an, wählt sie aus und öffnet Eigenschaften. Erste freie positive Liniennummer als Standard. Liste zeigt Ohne Verlauf und Stationszahl. Zeichnen über ausgewählte Linie oder Streckenverlauf zeichnen; Stationszuordnung funktioniert auch ohne bisherige Knoten. Löschen von Stationen entfernt nicht mehr automatisch die Linie. JavaScript-Syntaxprüfung bestanden; Windows-UI-Test offen.
