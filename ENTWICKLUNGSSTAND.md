@@ -37,3 +37,6 @@ NSIS Desktopverknüpfung always war bereits gesetzt. Zusätzlich erstellt die in
 
 ## 0.2.11
 Gemeinsame Stationsbalken senkrecht zur lokalen gezeichneten Linienrichtung gedreht (auch 45 Grad). Abschnittsreihenfolge auf kollineare überlappende Segmente übertragen, damit unterschiedlich unterteilte Linien dieselbe Sortierung verwenden. Bei mehreren überlappenden Reihenfolgevorgaben gewinnt die zuletzt iterierte Vorgabe; komplexe Verzweigungen und UI-Test offen. Nutzer-Screenshot als Fehlerreferenz, DVB-PDF nicht geprüft.
+
+## 0.2.12
+Separates Werkzeug Sperrstrecke verbindet zwei bestehende Knoten mit orangefarbenen kurzen Strichen, ohne Linienverzeichnis-Eintrag. Breite einstellbar, separat löschbar, JSON/SVG und Undo über Dokumentmodell. Gesperrte Station orange umrandet und gekreuzt, Name grau ohne Durchstreichen, keine Endstellennummer. Vorlage Nutzer-DVB-Ausschnitt; Maße angenähert. Bestehende aktive Linien werden nicht automatisch entfernt, Stationsstatus separat setzen. UI-Test offen.
