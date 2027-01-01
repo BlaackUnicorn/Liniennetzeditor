@@ -106,3 +106,6 @@ Busnummern bis drei Zeichen einheitlicher Kreis 24 Einheiten, ab vier Zeichen ho
 
 ## 0.2.34
 Gestrichelte Linien ohne schwarze durchgehende Unterkontur: ausschließlich farbige Striche mit transparenten Lücken. Durchgezogene Linien unverändert. Syntaxprüfung bestanden, Windows-UI-Test offen.
+
+## 0.2.35
+Beschriftungsposition als 3x3 Pfeiltastenfeld mit acht Positionen und Auto (derzeit bisherige Standardposition oben), vier zusätzliche schräge Beschriftungspositionen ±45 Grad. Auswahl setzt freie Position und Nummern-Snap zurück; freies Ziehen weiterhin möglich. Aktive Auswahl farblich markiert. Syntaxprüfung bestanden, visuelle Prüfung und echte automatische Kollisionsvermeidung offen.
