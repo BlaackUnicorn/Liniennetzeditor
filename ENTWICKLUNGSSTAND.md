@@ -124,3 +124,6 @@ Links/rechts ausgerichtete Stationsnamen vertikal als gesamter Textblock zentrie
 
 ## 0.2.40
 Stationsname und Zusatz als getrennte SVG-Texte in derselben verschiebbaren Gruppe. Grauer Endstellenhintergrund nur hinter dem Namen; Zusatz immer normalgewichtig, darunter mit bisherigem Zeilenabstand. Gemeinsame Ausrichtung bleibt. Syntaxprüfung bestanden, visuelle Windows-/Exportprüfung offen.
+
+## 0.2.41
+Manuelle Option großer Umsteigepunkt: weißes rechteckiges Symbol mit schwarzer Kontur, Standardwinkel 45°, Breite/Höhe separat einstellbar, Standardgröße abhängig von Linienbündel. Bestehende Winkelwahl überschreibt Standard. Keine automatische Kombiverbindung für markierte Stationen. Grauer Namenshintergrund auch bei Umsteigepunkten. Syntaxprüfung bestanden, visuelle Prüfung offen; Beschriftungsposition weiterhin manuell anpassbar.
