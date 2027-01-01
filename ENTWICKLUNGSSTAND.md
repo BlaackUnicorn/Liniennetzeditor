@@ -118,3 +118,6 @@ Doppelklick auf Stationsnamen nicht mehr über PointerEvent.detail (bei pointerd
 
 ## 0.2.38
 Mehrzeilige Stationsnamen im direkten Editor und Eigenschaften per Textarea. Shift+Enter Zeilenumbruch, Enter übernimmt; Leerzeichen bleiben unverändert, nur komplett leere Namen abgelehnt. SVG-tspan mit white-space:pre und xml:space preserve, leere Zeilen mit NBSP. Syntaxprüfung bestanden, Windows- und Exportdarstellung noch zu prüfen.
+
+## 0.2.39
+Links/rechts ausgerichtete Stationsnamen vertikal als gesamter Textblock zentriert: erste Grundlinie um halbe zusätzliche Zeilenhöhe angehoben, inklusive Zusatztext. Freie Positionen und Nummern-Snap unverändert. Syntax und Positionsberechnung für 1–4 Zeilen getestet; visuelle Windows-Prüfung offen.
