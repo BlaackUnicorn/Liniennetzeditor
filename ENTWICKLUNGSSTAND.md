@@ -136,3 +136,6 @@ Liniennummer-Schriftfarbe Auto/Weiß/Schwarz je Linie, Teilendstellen weiterhin 
 
 ## 0.2.44
 Beim Weiterzeichnen bestehender Linien erzeugt Shift+Klick einen Stützpunkt ohne Haltestelle. Auf einer vorhandenen Linie wird auf deren unversetzte Mittelachse projiziert (nearest), unabhängig vom Raster, damit die bestehende Parallelberechnung gemeinsame Teilstrecken erkennt. Shift+Klick auf Station kopiert deren Koordinate ohne Stationsmitgliedschaft; freie Fläche nutzt Raster. Beide Verlängerungsrichtungen unterstützt. Bedienhinweis ergänzt. Syntaxprüfung bestanden; interaktiver Test und komplexe Abzweiggeometrie offen.
+
+## 0.2.45
+Im 45°-Rastermodus werden nahezu horizontale/vertikale Stationsfolgen (Querabweichung bis 3 Einheiten, Längsabstand mindestens 10) visuell auf gemeinsame Achse gebracht. Gemeinsame Stationen und Stützpunkte bleiben feste Anker; widersprüchliche Anker verhindern Korrektur. Originalkoordinaten bleiben erhalten, Symbolwinkel nutzt korrigierten Pfad. Syntax und horizontale/vertikale Geometriebeispiele getestet; tatsächlicher Nutzerplan und Windows-UI offen. Freier Modus unverändert.
