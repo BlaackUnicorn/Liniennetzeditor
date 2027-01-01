@@ -28,3 +28,6 @@ Vor jeder grafischen Änderung den originalen DVB-Liniennetzplan direkt visuell 
 
 ## 0.2.8
 Stationsnamen im Auswahlmodus frei ziehen; Einrasten an vier Seiten der Liniennummer derselben Station, 8 Einheiten horizontaler Abstand, vertikale Textausrichtung näherungsweise. Alt unterdrückt Einrasten. Positionen relativ zur Station gespeichert; eingerastete Namen folgen der Liniennummer. Auswahl der Standard-Beschriftungsseite setzt freie Position zurück. Interaktionsänderung nach Nutzerwunsch; kein visueller DVB-Abgleich durchgeführt, keine Änderung der Linienabstände. UI-Test offen.
+
+## 0.2.9
+Schwarze Rasterpunkte, Standardradius 3 für neue Pläne, einstellbarer Parallelabstand (Standard 4), erste gemeinsame rechteckige Stationssymbole, umschaltbare unsichtbare Verzweigungspunkte (im Export ausgeblendet), Abschnittsreihenfolge über Auswahl eines Liniensegments. Einschränkungen: Reihenfolge an geometrische Segmentkoordinaten gebunden, nicht robust bei Verschieben oder unterschiedlich unterteilten Linien; Parallelführung weiterhin nur bei deckungsgleichen Teilabschnitten, Stationsbalken nur näherungsweise horizontal/vertikal. DVB-PDF konnte nicht geöffnet werden, Maße vorläufig. UI-Test offen.
