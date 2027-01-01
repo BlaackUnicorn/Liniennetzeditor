@@ -58,3 +58,6 @@ Sperrstrecken an aktiven Endknoten um Symbolhalbe plus 7 Einheiten gekürzt, an 
 
 ## 0.2.18
 Automatische stille Updates: Editor beim Start bis zu 12 Sekunden verborgen; bei vollständig geladenem Update während dieser Phase quitAndInstall(true,true), sonst Editor anzeigen und Download fortsetzen. Nach sichtbarem Start keine automatische Unterbrechung; autoInstallOnAppQuit=true installiert beim regulären Beenden. Keine automatische Installationsabfrage mehr. Manueller Menüpunkt bleibt. Windows-Praxistest offen; erstmaliger Wechsel von älterer Version kann noch alte Dialoge zeigen. Langsame Downloads werden erst beim Beenden installiert.
+
+## 0.2.19
+Auswahlmodus: Ziehen eines Linienabschnitts ab 5 Bildschirmpixeln erzeugt einen verschiebbaren unsichtbaren Stützpunkt; einfacher Klick behält Abschnittsauswahl. Parallelberechnung numerische Breiten/Abstände, expliziter Parallelitätstest, ID-Vergleich; Auswahlhervorhebung schmaler. Ursache der gemeldeten Überlagerung auf Geraden nicht abschließend reproduziert, keine Garantie der Behebung. UI-Test offen; Nutzer-Screenshot als Referenz.
