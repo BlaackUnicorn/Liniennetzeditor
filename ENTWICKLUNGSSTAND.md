@@ -151,3 +151,6 @@ Raster-Schaltfläche wechselt zwischen ganzem Raster (20), halbem Raster (10) un
 
 ## 0.2.49
 Bus-Breitenläufe verwenden jetzt den tatsächlich verbundenen Parallelpfad statt roher Teilsegment-Endpunkte; Breitenwechsel teilen diesen Pfad an gemeinsamen Verbindungspunkten. Übernommener Parallelversatz wird auch im offset-Feld aktualisiert. Syntaxprüfung bestanden. Konkreter Nutzerplan und Windows-Darstellung noch nicht getestet; weitere Versatzprobleme möglich.
+
+## 0.2.50
+Im Schema-Modus übernehmen gerade alleinige Bus-Folgeabschnitte kleine Querabweichungen (bis 6 Einheiten) eines angrenzenden Bündels. Widersprüchliche Bündelanker verhindern Korrektur. Keine Änderung gespeicherter Koordinaten oder Bündelabstände. Syntax und synthetischer gerader Übergang getestet; konkreter ElbePark-Plan und Windows-Test offen.
