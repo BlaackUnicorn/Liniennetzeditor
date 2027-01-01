@@ -34,3 +34,6 @@ Schwarze Rasterpunkte, Standardradius 3 für neue Pläne, einstellbarer Parallel
 
 ## 0.2.10
 NSIS Desktopverknüpfung always war bereits gesetzt. Zusätzlich erstellt die installierte Windows-App beim Start über Electron shell.writeShortcutLink eine fehlende oder falsch verknüpfte Liniennetzeditor.lnk im tatsächlichen Benutzer-Desktop (app.getPath), mit EXE als Icon. Installer startet App nach Abschluss standardmäßig. Ergebnis im updater.log. Bestehende korrekte Verknüpfung bleibt erhalten; bewusst gelöschte Verknüpfung wird beim nächsten Start neu erstellt. Windows-Praxistest offen.
+
+## 0.2.11
+Gemeinsame Stationsbalken senkrecht zur lokalen gezeichneten Linienrichtung gedreht (auch 45 Grad). Abschnittsreihenfolge auf kollineare überlappende Segmente übertragen, damit unterschiedlich unterteilte Linien dieselbe Sortierung verwenden. Bei mehreren überlappenden Reihenfolgevorgaben gewinnt die zuletzt iterierte Vorgabe; komplexe Verzweigungen und UI-Test offen. Nutzer-Screenshot als Fehlerreferenz, DVB-PDF nicht geprüft.
