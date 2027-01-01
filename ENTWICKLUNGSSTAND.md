@@ -64,3 +64,6 @@ Auswahlmodus: Ziehen eines Linienabschnitts ab 5 Bildschirmpixeln erzeugt einen 
 
 ## 0.2.20
 Stations-Linienzuordnung als vier Spalten eckiger farbiger Nummernfelder statt Checkboxen. Aktive Zuordnung kräftige Linienfarbe mit schwarzem Rahmen, inaktive blass, Durchfahrt gestrichelter Rahmen. Kontrasttext und aria-pressed, bisherige Zuordnungslogik und Rollenmenüs erhalten. Vorlage Nutzer-Screenshot Linienwerk. UI-Test offen.
+
+## 0.2.21
+Ursache der waagerechten Überlagerung reproduziert: Kollinearitätstest hatte nx und ny vertauscht. Korrigiert. JavaScript-Geometrietest mit zwei Linien waagerecht-diagonal-waagerecht: vorher beide horizontal y=0/80, nachher 14 Einheiten Mittellinienabstand (4 freie Lücke bei Breite 8 plus Rand); umgekehrte Zeichenrichtung ebenfalls bestanden. Windows-UI-Test offen.
