@@ -145,3 +145,6 @@ Busbreiten 2,5/5/8 global und abschnittsweise, Standard 5. Abschnittsüberschrei
 
 ## 0.2.47
 Fehler beim Weiterzeichnen behoben: tatsächlicher Karten-Klick nutzte immer push, obwohl Vorschau und Auswahl extendSide berücksichtigten. Jetzt extendLine mit unshift/push; versehentliche Abhängigkeit der Stationszuordnung von extendSide entfernt. Syntax und wiederholtes Verlängern beider Enden getestet. Bereits falsch sortierte Linien werden nicht automatisch umsortiert; Windows-Test offen.
+
+## 0.2.48
+Raster-Schaltfläche wechselt zwischen ganzem Raster (20), halbem Raster (10) und aus. Sichtbares Punktraster unverändert. Gilt für alle grid()-Operationen, insbesondere Stationsverschiebung und Platzierung. Autosave speichert Modus; alte Daten bleiben kompatibel. Syntax und drei Rastermodi getestet; Windows-UI offen.
