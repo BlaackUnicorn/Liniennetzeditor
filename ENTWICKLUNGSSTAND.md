@@ -85,3 +85,6 @@ Gleichnamige aktive Stationen (Name getrimmt, Groß-/Kleinschreibung ignoriert) 
 
 ## 0.2.27
 Abschnittsmenü mit farbigen eckigen Nummern, nur Linien am Segmentmittelpunkt. Gemeinsame Sortierfunktion für Menü und Geometrie, neueste Vorgabe gewinnt. Syntax und Geometrietest mit zwei gegenläufigen Linien und dritter separater Linie bestanden. Komplexe Verzweigungen und unterschiedlich unterteilte Abschnitte weiterhin nicht vollständig gelöst; Windows-Test offen.
+
+## 0.2.28
+Kombiverbindungen standardmäßig hinter Linien, Ebene umschaltbar, Verlauf horizontal zuerst/vertikal zuerst/direkt und Breite einstellbar. Eckige Pfade unabhängig vom globalen Kurvenradius. Einstellungen am Gruppenführer gespeichert. Einzelstationskonturen bleiben bestehen; freie Stützpunkte noch nicht umgesetzt. Syntaxprüfung bestanden, UI-Test offen.
