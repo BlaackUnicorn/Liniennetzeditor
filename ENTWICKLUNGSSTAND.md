@@ -97,3 +97,6 @@ Verkehrsmittel Bus nutzt konturlose Linien, runde Nummern (Teilendstelle weiß m
 
 ## 0.2.31
 Beim Wechsel des Verkehrsmittels auf Bus wird automatisch Breite 5 statt Straßenbahnstandard 8 gesetzt; beim Wechsel von Bus zurück auf andere Verkehrsmittel Breite 8. Individuelle Breite danach weiterhin einstellbar. Bestehende Buslinien unverändert. Gemischte Bus-/Bahn-Haltestellen bleiben ausdrücklich eckig. Syntaxprüfung bestanden, Windows-Test offen.
+
+## 0.2.32
+Automatische lokale Entwurfssicherung per localStorage bei Render und beforeunload, Wiederherstellung beim Start inklusive Raster/Schema. Kein Ersatz für JSON-Backups; Windows-Update-Persistenz nicht praktisch geprüft. Kollineare Teilbündel übernehmen Versatz größerer Bündel mit gleicher Linienmitgliedschaft als Teilmenge; Stationssymbol samt Beschriftung visuell quer zur Achse zentriert, Rasterkoordinaten unverändert. Geometrietest zwei durchgehende Linien plus dritte ab Mitte und Syntax bestanden. Komplexe konkurrierende Bündel und UI-Test offen.
