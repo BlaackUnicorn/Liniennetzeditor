@@ -76,3 +76,6 @@ Neue Linie im Seitenfenster legt sofort leere Linie an, wählt sie aus und öffn
 
 ## 0.2.24
 Endstellennummern standardmäßig nach tatsächlichen versetzten Linienkoordinaten sortiert (vertikal, bei Gleichstand horizontal); manuelle Versätze bleiben erhalten. Endstellen automatisch aus erstem/letztem Knoten bestimmt, alte explizite Endrollen beim Verlängern entfernt, Teilendstellen bleiben. Syntaxprüfung bestanden, Windows-UI-Test offen. Bei komplexen Verzweigungen ist die Sortierung anhand des nächstgelegenen Pfadpunkts eine Näherung.
+
+## 0.2.25
+Stationsnamen an End- und Teilendstellen automatisch hellgrau rechteckig hinterlegt, anhand Text-Boundingbox inklusive Zusatztext; normale und gesperrte Stationen unverändert. DVB-PDF nicht abrufbar, Grauton und Randabstand vorläufig. Syntaxprüfung bestanden, UI-/Exporttest offen.
