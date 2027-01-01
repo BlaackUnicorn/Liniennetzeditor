@@ -112,3 +112,6 @@ Beschriftungsposition als 3x3 Pfeiltastenfeld mit acht Positionen und Auto (derz
 
 ## 0.2.36
 Beschriftungspfeile als dunkelgraue SVG-Symbole statt Emoji, Auswahl neutral grau. Doppelklick auf Stationsbeschriftung im Auswahlmodus öffnet direktes Textfeld; Enter oder Fokusverlust speichert, Escape verwirft. Leere Namen werden nicht übernommen. Syntaxprüfung bestanden, Doppelklick/Drag im Windows-UI noch zu prüfen.
+
+## 0.2.37
+Doppelklick auf Stationsnamen nicht mehr über PointerEvent.detail (bei pointerdown unzuverlässig), sondern zwei kurze Pointerup-Klicks derselben Station innerhalb 500 ms und 10 Pixel. Ziehen beginnt erst ab 5 Pixel, kein Neurendern beim einfachen Klick. Syntaxprüfung bestanden, Windows-UI-Test offen.
