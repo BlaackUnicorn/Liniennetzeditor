@@ -139,3 +139,6 @@ Beim Weiterzeichnen bestehender Linien erzeugt Shift+Klick einen Stützpunkt ohn
 
 ## 0.2.45
 Im 45°-Rastermodus werden nahezu horizontale/vertikale Stationsfolgen (Querabweichung bis 3 Einheiten, Längsabstand mindestens 10) visuell auf gemeinsame Achse gebracht. Gemeinsame Stationen und Stützpunkte bleiben feste Anker; widersprüchliche Anker verhindern Korrektur. Originalkoordinaten bleiben erhalten, Symbolwinkel nutzt korrigierten Pfad. Syntax und horizontale/vertikale Geometriebeispiele getestet; tatsächlicher Nutzerplan und Windows-UI offen. Freier Modus unverändert.
+
+## 0.2.46
+Busbreiten 2,5/5/8 global und abschnittsweise, Standard 5. Abschnittsüberschreibungen geometrisch gespeichert wie Abschnittsreihenfolge; nach Verschieben ggf. neu zu setzen. Parallelabstände berücksichtigen lokale Breite ohne Buskontur; Stationsbündelbreite berücksichtigt angrenzende Breiten. Separate SVG-Breitenläufe; komplexe Kurven, Hohlstrich und Übergänge noch visuell zu prüfen. Syntax und Breitenlookup getestet.
