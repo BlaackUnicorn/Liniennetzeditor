@@ -121,3 +121,6 @@ Mehrzeilige Stationsnamen im direkten Editor und Eigenschaften per Textarea. Shi
 
 ## 0.2.39
 Links/rechts ausgerichtete Stationsnamen vertikal als gesamter Textblock zentriert: erste Grundlinie um halbe zusätzliche Zeilenhöhe angehoben, inklusive Zusatztext. Freie Positionen und Nummern-Snap unverändert. Syntax und Positionsberechnung für 1–4 Zeilen getestet; visuelle Windows-Prüfung offen.
+
+## 0.2.40
+Stationsname und Zusatz als getrennte SVG-Texte in derselben verschiebbaren Gruppe. Grauer Endstellenhintergrund nur hinter dem Namen; Zusatz immer normalgewichtig, darunter mit bisherigem Zeilenabstand. Gemeinsame Ausrichtung bleibt. Syntaxprüfung bestanden, visuelle Windows-/Exportprüfung offen.
