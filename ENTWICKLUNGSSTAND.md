@@ -142,3 +142,6 @@ Im 45°-Rastermodus werden nahezu horizontale/vertikale Stationsfolgen (Querabwe
 
 ## 0.2.46
 Busbreiten 2,5/5/8 global und abschnittsweise, Standard 5. Abschnittsüberschreibungen geometrisch gespeichert wie Abschnittsreihenfolge; nach Verschieben ggf. neu zu setzen. Parallelabstände berücksichtigen lokale Breite ohne Buskontur; Stationsbündelbreite berücksichtigt angrenzende Breiten. Separate SVG-Breitenläufe; komplexe Kurven, Hohlstrich und Übergänge noch visuell zu prüfen. Syntax und Breitenlookup getestet.
+
+## 0.2.47
+Fehler beim Weiterzeichnen behoben: tatsächlicher Karten-Klick nutzte immer push, obwohl Vorschau und Auswahl extendSide berücksichtigten. Jetzt extendLine mit unshift/push; versehentliche Abhängigkeit der Stationszuordnung von extendSide entfernt. Syntax und wiederholtes Verlängern beider Enden getestet. Bereits falsch sortierte Linien werden nicht automatisch umsortiert; Windows-Test offen.
