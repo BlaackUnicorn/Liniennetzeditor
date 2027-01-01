@@ -31,3 +31,6 @@ Stationsnamen im Auswahlmodus frei ziehen; Einrasten an vier Seiten der Liniennu
 
 ## 0.2.9
 Schwarze Rasterpunkte, Standardradius 3 für neue Pläne, einstellbarer Parallelabstand (Standard 4), erste gemeinsame rechteckige Stationssymbole, umschaltbare unsichtbare Verzweigungspunkte (im Export ausgeblendet), Abschnittsreihenfolge über Auswahl eines Liniensegments. Einschränkungen: Reihenfolge an geometrische Segmentkoordinaten gebunden, nicht robust bei Verschieben oder unterschiedlich unterteilten Linien; Parallelführung weiterhin nur bei deckungsgleichen Teilabschnitten, Stationsbalken nur näherungsweise horizontal/vertikal. DVB-PDF konnte nicht geöffnet werden, Maße vorläufig. UI-Test offen.
+
+## 0.2.10
+NSIS Desktopverknüpfung always war bereits gesetzt. Zusätzlich erstellt die installierte Windows-App beim Start über Electron shell.writeShortcutLink eine fehlende oder falsch verknüpfte Liniennetzeditor.lnk im tatsächlichen Benutzer-Desktop (app.getPath), mit EXE als Icon. Installer startet App nach Abschluss standardmäßig. Ergebnis im updater.log. Bestehende korrekte Verknüpfung bleibt erhalten; bewusst gelöschte Verknüpfung wird beim nächsten Start neu erstellt. Windows-Praxistest offen.
