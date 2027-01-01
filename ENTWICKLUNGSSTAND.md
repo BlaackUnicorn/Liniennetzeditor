@@ -61,3 +61,6 @@ Automatische stille Updates: Editor beim Start bis zu 12 Sekunden verborgen; bei
 
 ## 0.2.19
 Auswahlmodus: Ziehen eines Linienabschnitts ab 5 Bildschirmpixeln erzeugt einen verschiebbaren unsichtbaren Stützpunkt; einfacher Klick behält Abschnittsauswahl. Parallelberechnung numerische Breiten/Abstände, expliziter Parallelitätstest, ID-Vergleich; Auswahlhervorhebung schmaler. Ursache der gemeldeten Überlagerung auf Geraden nicht abschließend reproduziert, keine Garantie der Behebung. UI-Test offen; Nutzer-Screenshot als Referenz.
+
+## 0.2.20
+Stations-Linienzuordnung als vier Spalten eckiger farbiger Nummernfelder statt Checkboxen. Aktive Zuordnung kräftige Linienfarbe mit schwarzem Rahmen, inaktive blass, Durchfahrt gestrichelter Rahmen. Kontrasttext und aria-pressed, bisherige Zuordnungslogik und Rollenmenüs erhalten. Vorlage Nutzer-Screenshot Linienwerk. UI-Test offen.
