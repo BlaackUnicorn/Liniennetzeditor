@@ -100,3 +100,6 @@ Beim Wechsel des Verkehrsmittels auf Bus wird automatisch Breite 5 statt Straße
 
 ## 0.2.32
 Automatische lokale Entwurfssicherung per localStorage bei Render und beforeunload, Wiederherstellung beim Start inklusive Raster/Schema. Kein Ersatz für JSON-Backups; Windows-Update-Persistenz nicht praktisch geprüft. Kollineare Teilbündel übernehmen Versatz größerer Bündel mit gleicher Linienmitgliedschaft als Teilmenge; Stationssymbol samt Beschriftung visuell quer zur Achse zentriert, Rasterkoordinaten unverändert. Geometrietest zwei durchgehende Linien plus dritte ab Mitte und Syntax bestanden. Komplexe konkurrierende Bündel und UI-Test offen.
+
+## 0.2.33
+Busnummern bis drei Zeichen einheitlicher Kreis 24 Einheiten, ab vier Zeichen horizontale Kapselform mit 7 Einheiten Mehrbreite je Zeichen. Schrift 15 bei ein/zwei, 12 ab drei Zeichen, vertikal angepasst. Teilendstellen analog; Straßenbahn unverändert. Syntax und SVG-Attributtest bestanden; visuelle Windows-Prüfung offen. Nutzer-DVB-Ausschnitt als Vorlage.
