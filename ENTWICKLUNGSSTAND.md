@@ -148,3 +148,6 @@ Fehler beim Weiterzeichnen behoben: tatsächlicher Karten-Klick nutzte immer pus
 
 ## 0.2.48
 Raster-Schaltfläche wechselt zwischen ganzem Raster (20), halbem Raster (10) und aus. Sichtbares Punktraster unverändert. Gilt für alle grid()-Operationen, insbesondere Stationsverschiebung und Platzierung. Autosave speichert Modus; alte Daten bleiben kompatibel. Syntax und drei Rastermodi getestet; Windows-UI offen.
+
+## 0.2.49
+Bus-Breitenläufe verwenden jetzt den tatsächlich verbundenen Parallelpfad statt roher Teilsegment-Endpunkte; Breitenwechsel teilen diesen Pfad an gemeinsamen Verbindungspunkten. Übernommener Parallelversatz wird auch im offset-Feld aktualisiert. Syntaxprüfung bestanden. Konkreter Nutzerplan und Windows-Darstellung noch nicht getestet; weitere Versatzprobleme möglich.
