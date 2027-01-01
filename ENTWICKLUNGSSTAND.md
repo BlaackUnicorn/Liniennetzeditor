@@ -94,3 +94,6 @@ Kombisymbol als durchgehende zweilagige Kontur mit eckigen Enden und ohne separa
 
 ## 0.2.30
 Verkehrsmittel Bus nutzt konturlose Linien, runde Nummern (Teilendstelle weiß mit farbigem Rand), runde bzw. kapselförmige Stationssymbole bei ausschließlich Busbedienung. Bestehende Richtungshaltestellen-Dreiecke bleiben. Abschnittsmenü erzeugt frei verschiebbare farbgebundene Richtungspfeile mit Winkel, Umkehr und Löschen. Gemischte Bus/Tram-Stationen bleiben eckig, Kombisymbole unverändert; PDF nicht geprüft, Nutzerbilder als Referenz. Syntaxprüfung bestanden, UI/Exporttest offen.
+
+## 0.2.31
+Beim Wechsel des Verkehrsmittels auf Bus wird automatisch Breite 5 statt Straßenbahnstandard 8 gesetzt; beim Wechsel von Bus zurück auf andere Verkehrsmittel Breite 8. Individuelle Breite danach weiterhin einstellbar. Bestehende Buslinien unverändert. Gemischte Bus-/Bahn-Haltestellen bleiben ausdrücklich eckig. Syntaxprüfung bestanden, Windows-Test offen.
