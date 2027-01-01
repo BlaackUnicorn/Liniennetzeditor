@@ -40,3 +40,6 @@ Gemeinsame Stationsbalken senkrecht zur lokalen gezeichneten Linienrichtung gedr
 
 ## 0.2.12
 Separates Werkzeug Sperrstrecke verbindet zwei bestehende Knoten mit orangefarbenen kurzen Strichen, ohne Linienverzeichnis-Eintrag. Breite einstellbar, separat löschbar, JSON/SVG und Undo über Dokumentmodell. Gesperrte Station orange umrandet und gekreuzt, Name grau ohne Durchstreichen, keine Endstellennummer. Vorlage Nutzer-DVB-Ausschnitt; Maße angenähert. Bestehende aktive Linien werden nicht automatisch entfernt, Stationsstatus separat setzen. UI-Test offen.
+
+## 0.2.13
+Haltestelleneigenschaft Bedienungsrichtung: beide, rechts/entlang der Achse, links/entgegen der Achse. Schwarzes Dreieck im weißen Stationssymbol, lokale Streckenachse auch bei einzelnen Linien berücksichtigt und auf -90 bis unter 90 Grad normalisiert. Gesperrte Stationen behalten Kreuz ohne Pfeil. Einstellung im JSON gespeichert und im SVG dargestellt. Nutzer-DVB-Ausschnitt als Vorlage; bei Verzweigungen erste bedienende Linie als Richtungsreferenz. UI-Test offen.
