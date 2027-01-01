@@ -109,3 +109,6 @@ Gestrichelte Linien ohne schwarze durchgehende Unterkontur: ausschließlich farb
 
 ## 0.2.35
 Beschriftungsposition als 3x3 Pfeiltastenfeld mit acht Positionen und Auto (derzeit bisherige Standardposition oben), vier zusätzliche schräge Beschriftungspositionen ±45 Grad. Auswahl setzt freie Position und Nummern-Snap zurück; freies Ziehen weiterhin möglich. Aktive Auswahl farblich markiert. Syntaxprüfung bestanden, visuelle Prüfung und echte automatische Kollisionsvermeidung offen.
+
+## 0.2.36
+Beschriftungspfeile als dunkelgraue SVG-Symbole statt Emoji, Auswahl neutral grau. Doppelklick auf Stationsbeschriftung im Auswahlmodus öffnet direktes Textfeld; Enter oder Fokusverlust speichert, Escape verwirft. Leere Namen werden nicht übernommen. Syntaxprüfung bestanden, Doppelklick/Drag im Windows-UI noch zu prüfen.
