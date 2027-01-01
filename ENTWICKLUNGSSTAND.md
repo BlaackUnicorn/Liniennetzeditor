@@ -88,3 +88,6 @@ Abschnittsmenü mit farbigen eckigen Nummern, nur Linien am Segmentmittelpunkt. 
 
 ## 0.2.28
 Kombiverbindungen standardmäßig hinter Linien, Ebene umschaltbar, Verlauf horizontal zuerst/vertikal zuerst/direkt und Breite einstellbar. Eckige Pfade unabhängig vom globalen Kurvenradius. Einstellungen am Gruppenführer gespeichert. Einzelstationskonturen bleiben bestehen; freie Stützpunkte noch nicht umgesetzt. Syntaxprüfung bestanden, UI-Test offen.
+
+## 0.2.29
+Kombisymbol als durchgehende zweilagige Kontur mit eckigen Enden und ohne separate Stationsrahmen; Breite automatisch aus Symbolgröße des Gruppenführers, Standard zuerst senkrecht und vor Linien, vorhandene explizite Einstellungen bleiben. Bei unterschiedlichen Stationsgrößen oder mehrgleisigen Stationsbalken noch keine individuelle Konturanpassung. Syntaxprüfung bestanden, UI-Test offen.
