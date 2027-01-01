@@ -103,3 +103,6 @@ Automatische lokale Entwurfssicherung per localStorage bei Render und beforeunlo
 
 ## 0.2.33
 Busnummern bis drei Zeichen einheitlicher Kreis 24 Einheiten, ab vier Zeichen horizontale Kapselform mit 7 Einheiten Mehrbreite je Zeichen. Schrift 15 bei ein/zwei, 12 ab drei Zeichen, vertikal angepasst. Teilendstellen analog; Straßenbahn unverändert. Syntax und SVG-Attributtest bestanden; visuelle Windows-Prüfung offen. Nutzer-DVB-Ausschnitt als Vorlage.
+
+## 0.2.34
+Gestrichelte Linien ohne schwarze durchgehende Unterkontur: ausschließlich farbige Striche mit transparenten Lücken. Durchgezogene Linien unverändert. Syntaxprüfung bestanden, Windows-UI-Test offen.
