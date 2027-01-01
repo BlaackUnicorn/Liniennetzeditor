@@ -43,3 +43,6 @@ Separates Werkzeug Sperrstrecke verbindet zwei bestehende Knoten mit orangefarbe
 
 ## 0.2.13
 Haltestelleneigenschaft Bedienungsrichtung: beide, rechts/entlang der Achse, links/entgegen der Achse. Schwarzes Dreieck im weißen Stationssymbol, lokale Streckenachse auch bei einzelnen Linien berücksichtigt und auf -90 bis unter 90 Grad normalisiert. Gesperrte Stationen behalten Kreuz ohne Pfeil. Einstellung im JSON gespeichert und im SVG dargestellt. Nutzer-DVB-Ausschnitt als Vorlage; bei Verzweigungen erste bedienende Linie als Richtungsreferenz. UI-Test offen.
+
+## 0.2.14
+Stationswerkzeug platziert frei auf Raster bzw. ohne Raster; direkter Klick auf Linie fügt wie bisher Zwischenstation ein. Klick auf vorhandene Station wählt diese aus. Stationseigenschaften enthalten Checkbox je vorhandener Linie; Aktivierung fügt Station am nächstgelegenen Segment ein, Durchfahrt wird zu Halt. Deaktivierung entfernt Knoten aus Linien mit mehr als zwei Knoten; bei minimaler Zweiknotenlinie bleibt Geometrie als Durchfahrt erhalten, damit Linie nicht verschwindet. Station bleibt bestehen. Automatische Einfügung kann bei Schleifen/nahen Strecken falschen Abschnitt wählen; UI-Test offen.
