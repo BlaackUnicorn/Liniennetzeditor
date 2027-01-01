@@ -127,3 +127,6 @@ Stationsname und Zusatz als getrennte SVG-Texte in derselben verschiebbaren Grup
 
 ## 0.2.41
 Manuelle Option großer Umsteigepunkt: weißes rechteckiges Symbol mit schwarzer Kontur, Standardwinkel 45°, Breite/Höhe separat einstellbar, Standardgröße abhängig von Linienbündel. Bestehende Winkelwahl überschreibt Standard. Keine automatische Kombiverbindung für markierte Stationen. Grauer Namenshintergrund auch bei Umsteigepunkten. Syntaxprüfung bestanden, visuelle Prüfung offen; Beschriftungsposition weiterhin manuell anpassbar.
+
+## 0.2.42
+Große Umsteigepunkte erhalten keinen grauen Namenshintergrund allein aufgrund ihrer Knotenfunktion. Hintergrund nur nach bisheriger End-/Teilendstellenlogik. Symbol unverändert. Syntaxprüfung bestanden, visueller Test offen.
