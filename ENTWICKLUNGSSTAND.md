@@ -25,3 +25,6 @@ Automatische Parallelführung auf geometrisch deckungsgleichen geraden Teilabsch
 
 ## Verbindliche grafische Referenz
 Vor jeder grafischen Änderung den originalen DVB-Liniennetzplan direkt visuell prüfen: https://www.dvb.de/-/media/files/liniennetz/dvb_lnp_0501_st_2026_pdf.pdf . Linienabstände (sichtbare weiße Lücken zwischen schwarzen Außenrändern), Stationssymbole, Liniennummern, Endstellen, Kurven und Verzweigungen am Original orientieren. Bei fehlendem Zugriff ausdrücklich darauf hinweisen und keine vermeintlich originalgetreue Darstellung erfinden. Nutzerwünsche haben Vorrang. Offene Aufgabe: Parallelabstand anhand Original prüfen und anpassen.
+
+## 0.2.8
+Stationsnamen im Auswahlmodus frei ziehen; Einrasten an vier Seiten der Liniennummer derselben Station, 8 Einheiten horizontaler Abstand, vertikale Textausrichtung näherungsweise. Alt unterdrückt Einrasten. Positionen relativ zur Station gespeichert; eingerastete Namen folgen der Liniennummer. Auswahl der Standard-Beschriftungsseite setzt freie Position zurück. Interaktionsänderung nach Nutzerwunsch; kein visueller DVB-Abgleich durchgeführt, keine Änderung der Linienabstände. UI-Test offen.
