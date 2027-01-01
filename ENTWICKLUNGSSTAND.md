@@ -73,3 +73,6 @@ Liniennummernfelder in Stationseigenschaften zeigen immer die volle individuell 
 
 ## 0.2.23
 Neue Linie im Seitenfenster legt sofort leere Linie an, wählt sie aus und öffnet Eigenschaften. Erste freie positive Liniennummer als Standard. Liste zeigt Ohne Verlauf und Stationszahl. Zeichnen über ausgewählte Linie oder Streckenverlauf zeichnen; Stationszuordnung funktioniert auch ohne bisherige Knoten. Löschen von Stationen entfernt nicht mehr automatisch die Linie. JavaScript-Syntaxprüfung bestanden; Windows-UI-Test offen.
+
+## 0.2.24
+Endstellennummern standardmäßig nach tatsächlichen versetzten Linienkoordinaten sortiert (vertikal, bei Gleichstand horizontal); manuelle Versätze bleiben erhalten. Endstellen automatisch aus erstem/letztem Knoten bestimmt, alte explizite Endrollen beim Verlängern entfernt, Teilendstellen bleiben. Syntaxprüfung bestanden, Windows-UI-Test offen. Bei komplexen Verzweigungen ist die Sortierung anhand des nächstgelegenen Pfadpunkts eine Näherung.
