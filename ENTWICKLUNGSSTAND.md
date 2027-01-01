@@ -82,3 +82,6 @@ Stationsnamen an End- und Teilendstellen automatisch hellgrau rechteckig hinterl
 
 ## 0.2.26
 Gleichnamige aktive Stationen (Name getrimmt, Groß-/Kleinschreibung ignoriert) automatisch als Kombihaltestelle verbunden: graue rechtwinklige Balken mit schwarzer Kontur, kürzester Verbindungsbaum, graue Einzelsymbole, einmaliger Name. Option getrennt darstellen je Station. Linienzuordnung bleibt unabhängig. Nutzer-DVB-Ausschnitt als Vorlage; Konturübergänge und Knicklage vorläufig, keine Distanzgrenze. Syntaxprüfung bestanden, UI-/Exporttest offen.
+
+## 0.2.27
+Abschnittsmenü mit farbigen eckigen Nummern, nur Linien am Segmentmittelpunkt. Gemeinsame Sortierfunktion für Menü und Geometrie, neueste Vorgabe gewinnt. Syntax und Geometrietest mit zwei gegenläufigen Linien und dritter separater Linie bestanden. Komplexe Verzweigungen und unterschiedlich unterteilte Abschnitte weiterhin nicht vollständig gelöst; Windows-Test offen.
