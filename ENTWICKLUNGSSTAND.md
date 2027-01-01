@@ -55,3 +55,6 @@ Sperrstrecken an aktiven Endknoten um Symbolhalbe plus 7 Einheiten gekürzt, an 
 
 ## 0.2.17
 45-Grad-Routing richtungsunabhängig kanonisiert, sodass dieselben Knoten bei umgekehrter Zeichenrichtung dieselbe Geometrie erzeugen. Automatischer Stationswinkel bevorzugt diagonale Nachbarsegmente; manuelle Winkelwahl Auto/0/45/90/-45 ergänzt. Bestehende nicht deckungsgleiche Linien und komplexe Verzweigungen weiterhin nicht garantiert korrigiert; Änderung kann bisherige Knicklage umgekehrt gezeichneter Linien verändern. Nutzer-Screenshot als Referenz, UI-Test offen.
+
+## 0.2.18
+Automatische stille Updates: Editor beim Start bis zu 12 Sekunden verborgen; bei vollständig geladenem Update während dieser Phase quitAndInstall(true,true), sonst Editor anzeigen und Download fortsetzen. Nach sichtbarem Start keine automatische Unterbrechung; autoInstallOnAppQuit=true installiert beim regulären Beenden. Keine automatische Installationsabfrage mehr. Manueller Menüpunkt bleibt. Windows-Praxistest offen; erstmaliger Wechsel von älterer Version kann noch alte Dialoge zeigen. Langsame Downloads werden erst beim Beenden installiert.
