@@ -46,3 +46,6 @@ Haltestelleneigenschaft Bedienungsrichtung: beide, rechts/entlang der Achse, lin
 
 ## 0.2.14
 Stationswerkzeug platziert frei auf Raster bzw. ohne Raster; direkter Klick auf Linie fügt wie bisher Zwischenstation ein. Klick auf vorhandene Station wählt diese aus. Stationseigenschaften enthalten Checkbox je vorhandener Linie; Aktivierung fügt Station am nächstgelegenen Segment ein, Durchfahrt wird zu Halt. Deaktivierung entfernt Knoten aus Linien mit mehr als zwei Knoten; bei minimaler Zweiknotenlinie bleibt Geometrie als Durchfahrt erhalten, damit Linie nicht verschwindet. Station bleibt bestehen. Automatische Einfügung kann bei Schleifen/nahen Strecken falschen Abschnitt wählen; UI-Test offen.
+
+## 0.2.15
+Bei kollinearen Abschnitten mit wechselndem Parallelversatz wird der abrupte seitliche Sprung bei ausreichender Segmentlänge durch einen diagonalen Übergang vor der Abschnittsgrenze ersetzt. Raster/Knoten bleiben unverändert. Screenshot als Fehlerreferenz. Vollständig bündige Verzweigungen und kurze Abschnitte weiterhin offen; UI-Test offen.
