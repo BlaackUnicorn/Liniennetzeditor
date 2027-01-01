@@ -49,3 +49,6 @@ Stationswerkzeug platziert frei auf Raster bzw. ohne Raster; direkter Klick auf 
 
 ## 0.2.15
 Bei kollinearen Abschnitten mit wechselndem Parallelversatz wird der abrupte seitliche Sprung bei ausreichender Segmentlänge durch einen diagonalen Übergang vor der Abschnittsgrenze ersetzt. Raster/Knoten bleiben unverändert. Screenshot als Fehlerreferenz. Vollständig bündige Verzweigungen und kurze Abschnitte weiterhin offen; UI-Test offen.
+
+## 0.2.16
+Sperrstrecken an aktiven Endknoten um Symbolhalbe plus 7 Einheiten gekürzt, an gesperrten Knoten durchgehend. Orange Striche breiter (1,5-fache bisherige Breite), Muster 2/1,4. Gesperrte Station quadratisch weiß mit grauem Rahmen, orange Kreuz r=0,68*Symbolgröße über Ecken hinaus, grauer Name. DVB-Vergleich anhand Nutzer-Screenshots; Abstand bei großen gemeinsamen Stationsbalken nur näherungsweise. UI-Test offen.
