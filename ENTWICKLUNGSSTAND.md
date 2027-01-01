@@ -115,3 +115,6 @@ Beschriftungspfeile als dunkelgraue SVG-Symbole statt Emoji, Auswahl neutral gra
 
 ## 0.2.37
 Doppelklick auf Stationsnamen nicht mehr über PointerEvent.detail (bei pointerdown unzuverlässig), sondern zwei kurze Pointerup-Klicks derselben Station innerhalb 500 ms und 10 Pixel. Ziehen beginnt erst ab 5 Pixel, kein Neurendern beim einfachen Klick. Syntaxprüfung bestanden, Windows-UI-Test offen.
+
+## 0.2.38
+Mehrzeilige Stationsnamen im direkten Editor und Eigenschaften per Textarea. Shift+Enter Zeilenumbruch, Enter übernimmt; Leerzeichen bleiben unverändert, nur komplett leere Namen abgelehnt. SVG-tspan mit white-space:pre und xml:space preserve, leere Zeilen mit NBSP. Syntaxprüfung bestanden, Windows- und Exportdarstellung noch zu prüfen.
