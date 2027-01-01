@@ -52,3 +52,6 @@ Bei kollinearen Abschnitten mit wechselndem Parallelversatz wird der abrupte sei
 
 ## 0.2.16
 Sperrstrecken an aktiven Endknoten um Symbolhalbe plus 7 Einheiten gekürzt, an gesperrten Knoten durchgehend. Orange Striche breiter (1,5-fache bisherige Breite), Muster 2/1,4. Gesperrte Station quadratisch weiß mit grauem Rahmen, orange Kreuz r=0,68*Symbolgröße über Ecken hinaus, grauer Name. DVB-Vergleich anhand Nutzer-Screenshots; Abstand bei großen gemeinsamen Stationsbalken nur näherungsweise. UI-Test offen.
+
+## 0.2.17
+45-Grad-Routing richtungsunabhängig kanonisiert, sodass dieselben Knoten bei umgekehrter Zeichenrichtung dieselbe Geometrie erzeugen. Automatischer Stationswinkel bevorzugt diagonale Nachbarsegmente; manuelle Winkelwahl Auto/0/45/90/-45 ergänzt. Bestehende nicht deckungsgleiche Linien und komplexe Verzweigungen weiterhin nicht garantiert korrigiert; Änderung kann bisherige Knicklage umgekehrt gezeichneter Linien verändern. Nutzer-Screenshot als Referenz, UI-Test offen.
