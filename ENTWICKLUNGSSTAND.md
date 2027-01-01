@@ -91,3 +91,6 @@ Kombiverbindungen standardmäßig hinter Linien, Ebene umschaltbar, Verlauf hori
 
 ## 0.2.29
 Kombisymbol als durchgehende zweilagige Kontur mit eckigen Enden und ohne separate Stationsrahmen; Breite automatisch aus Symbolgröße des Gruppenführers, Standard zuerst senkrecht und vor Linien, vorhandene explizite Einstellungen bleiben. Bei unterschiedlichen Stationsgrößen oder mehrgleisigen Stationsbalken noch keine individuelle Konturanpassung. Syntaxprüfung bestanden, UI-Test offen.
+
+## 0.2.30
+Verkehrsmittel Bus nutzt konturlose Linien, runde Nummern (Teilendstelle weiß mit farbigem Rand), runde bzw. kapselförmige Stationssymbole bei ausschließlich Busbedienung. Bestehende Richtungshaltestellen-Dreiecke bleiben. Abschnittsmenü erzeugt frei verschiebbare farbgebundene Richtungspfeile mit Winkel, Umkehr und Löschen. Gemischte Bus/Tram-Stationen bleiben eckig, Kombisymbole unverändert; PDF nicht geprüft, Nutzerbilder als Referenz. Syntaxprüfung bestanden, UI/Exporttest offen.
