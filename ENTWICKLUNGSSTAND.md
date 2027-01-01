@@ -79,3 +79,6 @@ Endstellennummern standardmäßig nach tatsächlichen versetzten Linienkoordinat
 
 ## 0.2.25
 Stationsnamen an End- und Teilendstellen automatisch hellgrau rechteckig hinterlegt, anhand Text-Boundingbox inklusive Zusatztext; normale und gesperrte Stationen unverändert. DVB-PDF nicht abrufbar, Grauton und Randabstand vorläufig. Syntaxprüfung bestanden, UI-/Exporttest offen.
+
+## 0.2.26
+Gleichnamige aktive Stationen (Name getrimmt, Groß-/Kleinschreibung ignoriert) automatisch als Kombihaltestelle verbunden: graue rechtwinklige Balken mit schwarzer Kontur, kürzester Verbindungsbaum, graue Einzelsymbole, einmaliger Name. Option getrennt darstellen je Station. Linienzuordnung bleibt unabhängig. Nutzer-DVB-Ausschnitt als Vorlage; Konturübergänge und Knicklage vorläufig, keine Distanzgrenze. Syntaxprüfung bestanden, UI-/Exporttest offen.
